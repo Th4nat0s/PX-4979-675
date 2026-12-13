@@ -71,28 +71,14 @@ Settings saved in the supplied Bambu Studio project:
 
 These values describe the saved project configuration. Print quality and installed performance still need to be documented.
 
-## Installation
-
-A detailed procedure with photos still needs to be added. Before disassembly, unplug the USB mouse. Keep the original wheel to compare dimensions and assembly details.
-
-After replacement, check that the wheel rotates freely, scrolls in both directions and registers middle clicks if supported by the mouse.
-
-## To do
-
-- [x] Identify the mouse brand and product family from official listings.
-- [x] Add an official product photo of the mouse.
-- [ ] Add photos of the original scroll wheel and the repair.
-- [ ] Validate dimensions and fit.
-- [x] Include the Bambu Studio project and document its saved A1 mini settings.
-- [ ] Document print quality and any adjustments needed.
-- [ ] Add disassembly and installation steps.
-- [ ] Confirm operation after repair.
-- [ ] Identify the model author and choose a licence before publication.
-
 ## Credits and licence
 
-The STL was supplied for this project and renamed to `mouse-scroll-wheel-PX-4979-675.stl` for this repository. The model data is unchanged.
+This project's STL model, Bambu Studio project, rendered model preview and original documentation are licensed under [Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/). See [LICENSE](LICENSE).
 
-The model author and redistribution terms remain to be confirmed. No licence has been selected yet.
+You may copy, print, modify and redistribute this material, including for commercial purposes. Give credit to **Th4nat0s**, link to the original project and the licence, and indicate any changes you make.
 
-The product photograph is credited to PEARL / GeneralKeys and is not covered by any future licence for this project’s model.
+Suggested attribution:
+
+> Replacement scroll wheel — PX-4979-675, by Th4nat0s. Source: https://github.com/Th4nat0s/PX-4979-675. Licensed under CC BY 4.0: https://creativecommons.org/licenses/by/4.0/. Changes: describe your modifications, if any.
+
+The product photograph (`images/generalkeys-PX4979-mouse.png`) belongs to its respective rights holders, PEARL / GeneralKeys, and is excluded from this licence. Brand names and trademarks remain the property of their respective owners.
